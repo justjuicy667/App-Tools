@@ -1,0 +1,12 @@
+{
+  "name": "my-app",
+  "version": "1.0.0",
+  "description": "Generated with Project Forge + App Studio Toolkit",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0"
+  }
+}
